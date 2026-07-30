@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="utf-8">
+    <title>TM Portfolio</title>
+    <meta name="description" content="私のポートフォリオサイトです。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ファビコン -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- リセットCSS -->
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <!-- Googleフォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&display=swap" rel="stylesheet">
+
+    <!-- オリジナルCSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header-logo">
+            <a href="index.html"><img src="images/header-logo.png" alt=""></a>
+        </h1>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="index.html#works">Works</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button type="button" class="nav-btn" id="nav-btn">
+            <span class="nav-btn-line">
+                <span class="visually-hidden">メニュー開閉</span>
+            </span>
+        </button>
+    </header>
+
+    <div class="header-title">
+        <p class="myName">Taku <br> Portfolio</p>
+        <p class="myRole" id="works">Frontend Developer / coder</p>
+    </div>
+    
+    <section class="section-works">
+        <h2 class="heading-large __work">Works</h2>
+        <div class="works">
+            <figure class="works-content">
+                <img src="images/seminar1.png" alt="works画像">
+                <figcaption>◆<a href="https://taku041.github.io/seminar-app/">Seminar App</a><br><a class="github" href="https://github.com/taku041/seminar-app">GITHUB CODE</a></figcaption>
+            </figure>
+            <figure class="works-content">
+                <img src="images/sche1.png" alt="works画像">
+                <figcaption>◆<a href="https://taku041.github.io/schedule-manage-app/">Schedule Manage App</a><br><a class="github" href="https://github.com/taku041/schedule-manage-app">GITHUB CODE</a></figcaption>
+            </figure>
+            <figure class="works-content">
+                <img src="images/demo1.jpg" alt="works画像"><div></div>
+                <figcaption id="about">demo画像です。</figcaption>
+            </figure>
+        </div>
+    </section>
+    
+
+    <section class="section-about">
+        <h2 class="heading-large __about">About</h2>
+        <div class="about">
+            <figure class="about-content">
+                <img src="images/taku3x.png" alt="プロフィール画像">
+                <figcaption><span>takumi</span></figcaption>
+            </figure>
+            <p class="about-txt">●自己紹介<br>
+            山口県出身。福岡県内のデザイン系専門学校卒業後は、個人で主に通信関連のWebサイトを作成･運営してアフィリエイトを行っていました。昔からモノ作りが好きだったのですが、2022年頃よりプログラミングに興味を持ち始めてからは独学で少しずつWeb制作を学び始めました。2026年はスクールに入ってフロントエンド全般の学習を開始。現在は信頼されるフロントエンドエンジニアを目指して日々学びながらWeb制作・開発を行っています。</p>
+        </div>
+        <div id="contact"></div>
+    </section>
+    
+    
+    <form action="https://ssgform.com/s/KsWXdwecU96W" method="post">
+        <h2 class="heading-large __contact">Contact</h2>
+        <p>ご連絡はこちらのフォームよりお願いいたします。ご送信いただきました後は平日3日以内に折り返しご連絡させていただきますので、しばらくお待ちください。</p><br>
+        <div class="form-group">
+            <label for="name">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" name="name" required placeholder="山田 太郎">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">メールアドレス <span class="required">必須</span></label>
+            <input type="email" id="email" name="email" required placeholder="example@email.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="message">お問い合わせ内容 <span class="required">必須</span></label>
+            <textarea id="message" name="message" rows="5" required placeholder="こちらにお問い合わせ内容をご入力ください。"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">送信する</button>
+    </form>
+
+    <div class="bluesea">
+    </div>
+
+    <footer>
+        <div class="copyright">
+            <small style="text-align:center">&copy; 2026 TM Portfolio</small>
+        </div>
+    </footer>
+    <script src="./js/common.js"></script>
+    <script type="text/javascript" src="//web-analy104.site/thk-analytics-124/thk02/script.php" defer></script><noscript><img src="//web-analy104.site/thk-analytics-124/thk02/track.php" alt="" width="1" height="1" /></noscript>
+</body>
+</html>
