@@ -261,8 +261,10 @@ nav {
 .works-content img {
     border-radius: 10px;
 }
+
 .works-content {
     margin-bottom: 30px;
+    width: 100%;
 }
 
 .github {
@@ -436,6 +438,7 @@ textarea {
 
     .works {
         flex-direction: row;
+        align-items: flex-start;
         justify-content: space-between;
     }
 
