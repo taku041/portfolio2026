@@ -271,6 +271,10 @@ nav {
     font-size: 0.7rem;
 }
 
+.qiita {
+    text-align: center;
+    font-size: 1.2rem;
+}
 
 /* aboutのスタイル */
 .about {
